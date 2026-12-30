@@ -1,0 +1,137 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#b2c2e3;
+    padding:40px 60px;
+}
+
+h2{
+    margin-bottom:25px;
+    font-size:22px;
+    color:#222;
+}
+
+.container{
+    display:flex;
+    gap:25px;
+}
+
+.card{
+    background:#fff;
+    width:350px;
+    border-radius:12px;
+    border:1px solid #e0e0e0;
+    padding:20px;
+    position:relative;
+}
+
+.card-header{
+    stri
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+.card-header i{
+    font-size:22px;
+    color:#1f9d55;
+}
+
+.card-header h3{
+    font-size:18px;
+    color:#333;
+}
+
+.tabs{
+    display:flex;
+    gap:25px;
+    font-size:14px;
+    margin-bottom:20px;
+    border-bottom:1px solid #eee;
+    padding-bottom:10px;
+}
+
+.tabs span{
+    color:#888;
+    cursor:pointer;
+    padding-bottom:6px;
+}
+
+.tabs .active{
+    color:#1f9d55;
+    border-bottom:2px solid #1f9d55;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:12px;
+}
+
+.property{
+    border:1px solid #e0e0e0;
+    padding:12px 5px;
+    border-radius:8px;
+    text-align:center;
+    font-size:13px;
+    background:#fafafa;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.property:hover{
+    background:#f0fdf4;
+    border-color:#1f9d55;
+}
+
+.property b{
+    display:block;
+    font-size:14px;
+    color:#333;
+}
+
+.property span{
+    font-size:12px;
+    color:#777;
+}
+
+.arrow{
+    position:absolute;
+    right:-12px;
+    top:50%;
+    transform:translateY(-50%);
+    background:#1f9d55;
+    color:#fff;
+    width:30px;
+    height:30px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:16px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.2);
+}
+
+.dots{
+    display:flex;
+    justify-content:center;
+    gap:6px;
+    margin-top:15px;
+}
+
+.dots span{
+    width:6px;
+    height:6px;
+    background:#ccc;
+    border-radius:50%;
+}
+
+.dots .active{
+    background:#1f9d55;
+}
